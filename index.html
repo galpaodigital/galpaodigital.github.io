@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Galpão Digital, com uma empilhadeira, uma prensa e um trator em maquete 3D">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Alfa+Slab+One&display=swap">
 <style>
 :root{--concreto:#e4e3df;--papel:#f8f7f4;--grafite:#2a2d30;--cinza:#5b6064;--linha:#c5c4be;--amarelo:#f0b400}
 *{box-sizing:border-box;min-width:0}
@@ -44,9 +44,6 @@ dl{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font
 dt{color:var(--cinza)}dd{margin:0;font-weight:500}
 .pe{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:14px}
 .abrir{font-weight:600;border-bottom:3px solid var(--amarelo)}
-.sit{font-size:14px;color:var(--cinza)}
-.nota{align-self:end;padding:0 4px 4px;color:var(--cinza);font-size:15px}
-.nota b{color:var(--grafite)}.nota p{margin:8px 0 0}
 footer{border-top:1px solid var(--linha);padding:18px 0 28px;color:var(--cinza);font-size:14px}
 footer p{margin:0}
 
@@ -63,8 +60,12 @@ button:hover{background:#43484c}
 footer p{max-width:820px}
 /* tela larga: foto ao lado do texto, para o cartão ocupar metade da altura */
 @media(min-width:900px){.maq{display:grid;grid-template-columns:42% 1fr;grid-template-rows:auto 1fr}.maq img{grid-row:1/3;height:100%;aspect-ratio:auto;position:absolute;inset:0}.foto{grid-row:1/3;position:relative;min-height:206px}.placa{margin:14px 16px 0 16px;justify-self:start}.corpo{padding:9px 16px 14px}h2{font-size:21px}dl{margin-top:8px}.pe{padding-top:10px}}
-@media(max-width:620px){button{padding:0 14px}.grade{gap:12px}.placa{margin:-12px 6px 0 8px;font-size:13px;padding:4px 8px}.corpo{padding:8px 10px 12px;font-size:14px;line-height:1.4}h2{font-size:17px}dl{display:block;margin-top:8px;font-size:14px}dt{font-size:13px}dd+dt{margin-top:5px}.pe{flex-wrap:wrap;gap:4px 10px;padding-top:10px}.sit{font-size:13px}.nota{font-size:14px}}
-header .obra{display:inline-block;margin:12px 0 4px;padding:7px 12px;background:var(--amarelo);color:var(--grafite);border-radius:2px;font-size:16px;line-height:1.35}
+@media(max-width:620px){button{padding:0 14px}.grade{gap:12px}.placa{margin:-12px 6px 0 8px;font-size:13px;padding:4px 8px}.corpo{padding:8px 10px 12px;font-size:14px;line-height:1.4}h2{font-size:17px}dl{display:block;margin-top:8px;font-size:14px}dt{font-size:13px}dd+dt{margin-top:5px}.pe{flex-wrap:wrap;gap:4px 10px;padding-top:10px}}
+/* cabeçalho centralizado; as letras do nome têm linhas de tijolo */
+header .dentro{text-align:center}header p{margin-left:auto;margin-right:auto}
+header h1{font:400 clamp(36px,10.4vw,60px)/1.15 "Alfa Slab One","Barlow Semi Condensed",serif;color:#f1efe9}
+@supports((-webkit-background-clip:text) or (background-clip:text)){header h1{display:inline-block;background:#f1efe9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='18'%3E%3Cpath d='M0 .5H26M0 9.5H26M6.5 0V9M19.5 9V18' stroke='%232a2d30' stroke-opacity='.34' fill='none'/%3E%3C/svg%3E");-webkit-background-clip:text;background-clip:text;color:transparent}}
+header .obra{display:table;margin:10px auto 4px;padding:7px 12px;background:var(--amarelo);color:var(--grafite);border-radius:2px;font-size:16px;line-height:1.35}
 /* contato */
 header a{display:inline-block;margin-top:12px;color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--amarelo)}
 .contato{display:grid;grid-template-columns:1fr 1.7fr;gap:16px 40px;border-top:1px solid var(--linha);padding:28px 0 36px}
@@ -97,7 +98,7 @@ button:disabled{opacity:.6;cursor:default}
 <div class="barra"><p class="conta" id="conta" role="status"></p><button id="todas" type="button">Ver todas as máquinas</button></div>
 <div class="grade" id="grade"></div>
 <section class="contato" id="contato">
-<div><h2>Críticas e sugestões</h2><p>Use este espaço para fazer uma reclamação, dar uma sugestão ou avisar sobre um erro no site ou nas maquetes. Se o erro for em uma máquina, diga qual.</p><p class="miudo">Este espaço trata só do Galpão Digital e não recebe denúncia trabalhista.</p></div>
+<div><h2>Críticas e sugestões</h2><p>Use este espaço para fazer uma reclamação, dar uma sugestão ou avisar sobre um erro no site ou nas maquetes. Se o erro for em uma máquina, diga qual.</p></div>
 <form id="fale" novalidate>
 <label class="inteiro">Assunto<select name="assunto"><option>Sugestão</option><option>Reclamação ou crítica</option><option>Erro no site ou em uma maquete</option><option>Outro assunto</option></select></label>
 <label>Seu nome <small>(opcional)</small><input name="nome" type="text" autocomplete="name" maxlength="120"></label>
@@ -119,15 +120,14 @@ const $=id=>document.getElementById(id),nome=$('nome'),setor=$('setor'),faz=$('f
 const limpo=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const html=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const plural=n=>n===1?'1 máquina':n+' máquinas';
-const nota='<div class="nota">'+Object.entries(GALPAO.situacoes).filter(([s])=>maquinas.some(m=>m.situacao===s)).map(([s,t])=>`<p><b>${html(s)}:</b> ${html(t)}</p>`).join('')+'</div>';
-const cartao=m=>`<a class="maq" href="${html(m.link)}" target="_blank" rel="noopener"><div class="foto"><img src="fotos/${html(m.foto)}" alt=""></div><span class="placa">${html(setor.value||m.setores[0])}</span><div class="corpo"><h2>${html(m.nome)}</h2><p>${html(m.resumo)}</p><dl><dt>Norma</dt><dd>${html(m.norma)}</dd><dt>Acidente</dt><dd>${html(m.acidente)}</dd></dl><div class="pe"><span class="abrir">Abrir maquete</span><span class="sit">${html(m.situacao)}</span></div></div></a>`;
+const cartao=m=>`<a class="maq" href="${html(m.link)}" target="_blank" rel="noopener"><div class="foto"><img src="fotos/${html(m.foto)}" alt=""></div><span class="placa">${html(setor.value||m.setores[0])}</span><div class="corpo"><h2>${html(m.nome)}</h2><p>${html(m.resumo)}</p><dl><dt>Norma</dt><dd>${html(m.norma)}</dd><dt>Acidente</dt><dd>${html(m.acidente)}</dd></dl><div class="pe"><span class="abrir">Abrir maquete</span></div></div></a>`;
 function mostrar(){
  const palavras=limpo(nome.value).split(/\s+/).filter(Boolean);
  const achadas=maquinas.filter(m=>(!setor.value||m.setores.includes(setor.value))&&(!faz.value||m.faz===faz.value)&&palavras.every(p=>limpo(m.nome+' '+m.outrosNomes).includes(p)));
  const filtrado=palavras.length||setor.value||faz.value;
  $('conta').textContent=filtrado?`${achadas.length} de ${plural(maquinas.length)}`:plural(maquinas.length);
  const soSetor=setor.value&&!palavras.length&&!faz.value;
- $('grade').innerHTML=achadas.length?achadas.map(cartao).join('')+nota:`<p class="vazio">${soSetor?'Ainda não há maquete deste setor.':'Nenhuma máquina encontrada com esses filtros.'}</p>`;
+ $('grade').innerHTML=achadas.length?achadas.map(cartao).join(''):`<p class="vazio">${soSetor?'Ainda não há maquete deste setor.':'Nenhuma máquina encontrada com esses filtros.'}</p>`;
 }
 GALPAO.setores.forEach(s=>setor.add(new Option(s,s)));
 [...new Set(maquinas.map(m=>m.faz))].sort((a,b)=>a.localeCompare(b,'pt-BR')).forEach(f=>faz.add(new Option(f,f)));

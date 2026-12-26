@@ -8,7 +8,6 @@ const GALPAO = {
       "resumo": "Estampa e corta chapas.",
       "norma": "NR-12, Anexo VIII",
       "acidente": "Amputação de dedos e mãos",
-      "situacao": "Em teste",
       "faz": "Prensar e moldar",
       "setores": ["Metalurgia e usinagem", "Plástico, borracha e química", "Couro e calçados"],
       "outrosNomes": "prensa mecânica excêntrica estampar"
@@ -21,7 +20,6 @@ const GALPAO = {
       "resumo": "Pica capim, cana e milho.",
       "norma": "NR-31, capítulo 31.12",
       "acidente": "Mão e braço puxados pelos rolos",
-      "situacao": "Protótipo",
       "faz": "Triturar e picar",
       "setores": ["Rural"],
       "outrosNomes": "picadeira picadora de forragem forrageira silagem"
@@ -34,7 +32,6 @@ const GALPAO = {
       "resumo": "Puxa e aciona implementos.",
       "norma": "NR-31, capítulo 31.12",
       "acidente": "Capotamento; enroscamento no cardã",
-      "situacao": "Protótipo",
       "faz": "Puxar e acionar",
       "setores": ["Rural", "Construção civil"],
       "outrosNomes": "agrícola tomada de potência tdp cardan"
@@ -47,7 +44,6 @@ const GALPAO = {
       "resumo": "Corta carne com osso.",
       "norma": "NR-12, Anexo VII",
       "acidente": "Amputação e corte de dedos",
-      "situacao": "Protótipo",
       "faz": "Cortar e serrar",
       "setores": ["Frigoríficos e açougues", "Comércio, serviços e reciclagem"],
       "outrosNomes": "serra-fita açougue supermercado"
@@ -60,7 +56,6 @@ const GALPAO = {
       "resumo": "Levanta e transporta cargas.",
       "norma": "NR-11 e NR-12",
       "acidente": "Atropelamento; tombamento",
-      "situacao": "Em teste",
       "faz": "Transportar e erguer",
       "setores": ["Movimentação de cargas", "Siderurgia e fundição", "Alimentos, bebidas e panificação", "Construção civil", "Plástico, borracha e química", "Comércio, serviços e reciclagem", "Mineração, rochas e cerâmica"],
       "outrosNomes": "garfo palete depósito"
@@ -82,9 +77,5 @@ const GALPAO = {
     "Siderurgia e fundição",
     "Têxtil e confecção",
     "Vapor e ar comprimido"
-  ],
-  "situacoes": {
-    "Em teste": "revisada, mas ainda sem teste diante de uma máquina real.",
-    "Protótipo": "feita antes das regras de revisão do projeto."
-  }
+  ]
 };
