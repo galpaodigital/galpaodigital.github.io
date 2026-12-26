@@ -59,6 +59,18 @@ const GALPAO = {
       "faz": "Transportar e erguer",
       "setores": ["Movimentação de cargas", "Siderurgia e fundição", "Alimentos, bebidas e panificação", "Construção civil", "Plástico, borracha e química", "Comércio, serviços e reciclagem", "Mineração, rochas e cerâmica"],
       "outrosNomes": "garfo palete depósito"
+    },
+    {
+      "nome": "Serra circular de bancada",
+      "mostrar": true,
+      "link": "https://claude.ai/artifact/BoHvjhCQNYmWunkJi9TKDm",
+      "foto": "serra-circular-bancada.jpg",
+      "resumo": "Corta madeira.",
+      "norma": "NR-12 e NR-18",
+      "acidente": "Amputação e corte de dedos",
+      "faz": "Cortar e serrar",
+      "setores": ["Madeira e móveis", "Construção civil", "Plástico, borracha e química"],
+      "outrosNomes": "serra de mesa marcenaria carpintaria marceneiro obra"
     }
   ],
   "setores": [
