@@ -71,6 +71,18 @@ const GALPAO = {
       "faz": "Cortar e serrar",
       "setores": ["Madeira e móveis", "Construção civil", "Plástico, borracha e química"],
       "outrosNomes": "serra de mesa marcenaria carpintaria marceneiro obra"
+    },
+    {
+      "nome": "Pulverizador de agrotóxicos",
+      "mostrar": true,
+      "link": "https://claude.ai/artifact/1zxPYHTnP1Cs15PYtNuaZ5",
+      "foto": "pulverizador-agrotoxicos.jpg",
+      "resumo": "Aplica agrotóxico na lavoura.",
+      "norma": "NR-31, capítulos 31.7 e 31.12",
+      "acidente": "Intoxicação; choque na rede elétrica",
+      "faz": "Pulverizar",
+      "setores": ["Rural"],
+      "outrosNomes": "costal manual de barras tratorizado bomba veneno defensivo agrícola calda"
     }
   ],
   "setores": [
