@@ -83,6 +83,18 @@ const GALPAO = {
       "faz": "Pulverizar",
       "setores": ["Rural"],
       "outrosNomes": "costal manual de barras tratorizado bomba veneno defensivo agrícola calda"
+    },
+    {
+      "nome": "Prensa hidráulica",
+      "mostrar": true,
+      "link": "https://claude.ai/artifact/MEUZ8JCHkdiUcrDU3J97Q6",
+      "foto": "prensa-hidraulica.jpg",
+      "resumo": "Corta, dobra e molda peças.",
+      "norma": "NR-12, Anexo VIII",
+      "acidente": "Esmagamento e amputação de dedos e mãos",
+      "faz": "Prensar e moldar",
+      "setores": ["Metalurgia e usinagem", "Plástico, borracha e química", "Madeira e móveis", "Couro e calçados", "Comércio, serviços e reciclagem"],
+      "outrosNomes": "prensa a óleo estampar repuxo vulcanizar"
     }
   ],
   "setores": [
